@@ -20,6 +20,7 @@ On my GitHub profile, you'll discover:
 ## Connect With Me
 - **LinkedIn**: [Manish@LinkedIn](https://www.linkedin.com/in/manish-kumar-1810)
 - **UpWork**: [Manish@UpWork](https://www.upwork.com/freelancers/manishkumarsharma)
+- **Personal Website**: [manishkumarsharma.com](https://manishkumarsharma.com)
 - **email**: manishkumar.sharma0103@gmail.com
 
 Feel free to explore my repositories, star projects you find interesting, and reach out to connect or collaborate on exciting projects. Let's build awesome things together in the cloud!
