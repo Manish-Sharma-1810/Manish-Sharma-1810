@@ -1,27 +1,40 @@
-# Welcome to My GitHub Profile!
+# Manish Kumar
 
-## About Me
-Hello there! My name is **Manish Kumar**.
-I'm passionate about cloud technologies, particularly specializing in Amazon Web Services (AWS). My expertise lies in leveraging AWS services to architect scalable, resilient, and secure cloud solutions. I hold the AWS Solution Architect certification, reflecting my commitment to mastering AWS best practices and architectures.
+**Senior Data Platform Engineer at isolved**, based in Bengaluru, India
 
-## What I Do
-- **AWS Developer**: I have a strong background in AWS services, including but not limited to EC2, S3, Lambda, API Gateway, DynamoDB, RDS, Kinesis, SQS, SNS, SES, CloudWatch, and more.
-- **AWS Solution Architect**: I design robust, scalable, and secure AWS architectures tailored to meet the unique requirements of various applications and workloads with hight availibility.
-- **Python Enthusiast**: Python is my go-to language for developing serverless applications, automation scripts, and backend services within the AWS ecosystem.
-- **Serverless Advocate**: I advocate for serverless architectures as they offer scalability, cost-efficiency, and reduced operational overhead.
-- **Cloud Security Advocate**: I prioritize cloud security and stay updated with the latest security best practices and compliance standards in AWS.
+I build AI agents, RAG pipelines and the data platforms that feed them, on Amazon Bedrock AgentCore, Databricks and AWS. I care most about what happens when something goes wrong: catching it, recovering and explaining why.
 
-## What You'll Find Here
-On my GitHub profile, you'll discover:
-- **Code Samples**: I share code snippets, projects, and scripts related to AWS, Python, serverless computing, and cloud security.
-- **Tutorials and Guides**: I contribute to the developer community by publishing tutorials, guides, and how-to articles on AWS, Python, serverless computing, and cloud security.
-- **Open Source Contributions**: I actively contribute to open-source projects, especially those related to AWS SDKs, Python libraries, and serverless frameworks.
+**[See my portfolio](https://manishkumarsharma.com)** for project details, architecture diagrams, two interactive pipeline demos and my resume.
 
-## Connect With Me
-- **LinkedIn**: [Manish@LinkedIn](https://www.linkedin.com/in/manish-kumar-1810)
-- **UpWork**: [Manish@UpWork](https://www.upwork.com/freelancers/manishkumarsharma)
-- **Personal Website**: [manishkumarsharma.com](https://manishkumarsharma.com)
-- **email**: manishkumar.sharma0103@gmail.com
+## What I work on
 
-Feel free to explore my repositories, star projects you find interesting, and reach out to connect or collaborate on exciting projects. Let's build awesome things together in the cloud!
+- **AI agents and RAG:** agents and retrieval pipelines on Amazon Bedrock, with guardrails, evaluation and tracing.
+- **Data platforms:** Databricks administration, Unity Catalog, PySpark pipelines and medallion tables.
+- **Event-driven AWS:** Lambda, Step Functions, EventBridge, SQS and DynamoDB, with retries and dead-letter queues.
+- **Infrastructure as code:** Terraform, OpenTofu, Scalr and GitHub Actions.
 
+## Selected work
+
+| Project | What it does |
+|---|---|
+| Agentic RAG assistant | Answers engineering questions from tickets and wiki pages, and indexes only what changed |
+| HR data automation | Validates events from several business systems and loads them into Databricks |
+| Identity data platform | Replaced a third-party integration tool with tested, automatically deployed code on AWS |
+| Threat-Sense | Streams service logs and combines them with threat intelligence to show risks in real time |
+
+This work was done for employers, so the code is private. [Read how each one works](https://manishkumarsharma.com/#projects).
+
+## Certifications
+
+- AWS Certified Solutions Architect, Associate
+- AWS Certified Cloud Practitioner
+
+## Public projects
+
+- [Data science and ML notebooks](https://github.com/Manish-Sharma-1810/Data-Science-and-Machine-Learning-Projects): 16 studies, including forecasting, loan risk and recommendations
+- [Stock price forecaster](https://github.com/Manish-Sharma-1810/Stock_Price_Predictor): interactive forecasts with Prophet and Streamlit
+- [CloudFormation templates](https://github.com/Manish-Sharma-1810/AWS-CloudFormation): Lambda roles and policies as code
+
+## Contact
+
+[Portfolio](https://manishkumarsharma.com) | [LinkedIn](https://www.linkedin.com/in/manish-kumar-1810) | [Upwork](https://www.upwork.com/freelancers/manishkumarsharma) | [Email](mailto:manishkumar.sharma0103@gmail.com)
